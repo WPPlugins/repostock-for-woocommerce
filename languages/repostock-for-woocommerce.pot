@@ -1,0 +1,381 @@
+# Copyright (C) 2026 Angel Vicedo
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Repostock for WooCommerce 1.1.3\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: includes/class-repostock-admin.php:59 includes/class-repostock-admin.php:60
+#: includes/class-repostock-admin.php:198
+msgid "Stock"
+msgstr ""
+
+#: includes/class-repostock-admin.php:80
+msgid "Rows per page"
+msgstr ""
+
+#: includes/class-repostock-admin.php:108
+msgid "View stock"
+msgstr ""
+
+#: includes/class-repostock-admin.php:141
+msgid "ID"
+msgstr ""
+
+#: includes/class-repostock-admin.php:142 includes/class-repostock-table.php:81
+msgid "SKU"
+msgstr ""
+
+#: includes/class-repostock-admin.php:143
+msgid "Type"
+msgstr ""
+
+#: includes/class-repostock-admin.php:144
+msgid "Parent product"
+msgstr ""
+
+#: includes/class-repostock-admin.php:145
+#: includes/class-repostock-admin.php:230 includes/class-repostock-table.php:80
+msgid "Product"
+msgstr ""
+
+#: includes/class-repostock-admin.php:146 includes/class-repostock-table.php:82
+msgid "Status"
+msgstr ""
+
+#: includes/class-repostock-admin.php:147 includes/class-repostock-table.php:83
+msgid "Quantity"
+msgstr ""
+
+#: includes/class-repostock-admin.php:152
+msgid "1 unsaved change"
+msgstr ""
+
+#. translators: %d: number of changes.
+#: includes/class-repostock-admin.php:154
+#, php-format
+msgid "%d unsaved changes"
+msgstr ""
+
+#: includes/class-repostock-admin.php:155
+msgid "Saving…"
+msgstr ""
+
+#: includes/class-repostock-admin.php:156
+msgid "Saved"
+msgstr ""
+
+#: includes/class-repostock-admin.php:157
+msgid ""
+"Your session has expired. Log in again in another tab and save again: your "
+"changes are still here."
+msgstr ""
+
+#: includes/class-repostock-admin.php:158
+msgid "The server could not be reached. Check your connection and save again."
+msgstr ""
+
+#. translators: %d: HTTP error code.
+#: includes/class-repostock-admin.php:160
+#, php-format
+msgid ""
+"It could not be saved: the server returned an error (%d). Reload the page "
+"and try again."
+msgstr ""
+
+#: includes/class-repostock-admin.php:161 includes/class-repostock-ajax.php:235
+#: includes/class-repostock-ajax.php:338
+msgid "Enter a whole number, 0 or higher."
+msgstr ""
+
+#: includes/class-repostock-admin.php:162 includes/class-repostock-ajax.php:245
+msgid "This product uses a quantity: change the units."
+msgstr ""
+
+#: includes/class-repostock-admin.php:163
+msgid "Save or discard your changes first."
+msgstr ""
+
+#: includes/class-repostock-admin.php:164
+msgid ""
+"This file cannot be read. Use a CSV file with a heading row, of up to 2 MB."
+msgstr ""
+
+#: includes/class-repostock-admin.php:165
+msgid ""
+"The file needs an \"ID\" or \"SKU\" column, and a \"Quantity\" or \"Status\" "
+"column."
+msgstr ""
+
+#: includes/class-repostock-admin.php:166
+msgid "Checking the file…"
+msgstr ""
+
+#: includes/class-repostock-admin.php:167
+msgid "This product is more than once in the file."
+msgstr ""
+
+#. translators: 1: products that will change, 2: unchanged lines, 3: lines with errors.
+#: includes/class-repostock-admin.php:169
+#, php-format
+msgid "Will change: %1$s. Unchanged: %2$s. With errors: %3$s."
+msgstr ""
+
+#. translators: 1: products saved, 2: products not saved.
+#: includes/class-repostock-admin.php:171
+#, php-format
+msgid "Saved: %1$s. Not saved: %2$s."
+msgstr ""
+
+#. translators: 1: products processed, 2: total.
+#: includes/class-repostock-admin.php:173
+#, php-format
+msgid "Saving %1$s of %2$s…"
+msgstr ""
+
+#. translators: %s: line number in the file.
+#: includes/class-repostock-admin.php:175
+#, php-format
+msgid "Line %s"
+msgstr ""
+
+#. translators: %s: number of rows.
+#: includes/class-repostock-admin.php:177
+#, php-format
+msgid "And %s more."
+msgstr ""
+
+#: includes/class-repostock-admin.php:178
+msgid "Close"
+msgstr ""
+
+#: includes/class-repostock-admin.php:179
+msgid "Cancel"
+msgstr ""
+
+#: includes/class-repostock-admin.php:180
+msgid "Select at least one product first."
+msgstr ""
+
+#: includes/class-repostock-admin.php:193
+msgid "You are not allowed to view this page."
+msgstr ""
+
+#: includes/class-repostock-admin.php:199
+msgid "Export CSV"
+msgstr ""
+
+#: includes/class-repostock-admin.php:200
+#: includes/class-repostock-admin.php:201
+#: includes/class-repostock-admin.php:224
+msgid "Import CSV"
+msgstr ""
+
+#: includes/class-repostock-admin.php:203
+msgid ""
+"Out of stock products come first. Type the units you actually have (that "
+"will be the stock) and click \"Save changes\"."
+msgstr ""
+
+#: includes/class-repostock-admin.php:205
+msgid ""
+"Stock management is turned off in WooCommerce. Turn it on in WooCommerce → "
+"Settings → Products → Inventory to use quantities."
+msgstr ""
+
+#: includes/class-repostock-admin.php:207
+msgid "Turn on JavaScript to save the stock."
+msgstr ""
+
+#: includes/class-repostock-admin.php:214
+msgid "Search name or SKU"
+msgstr ""
+
+#: includes/class-repostock-admin.php:220
+msgid "Discard"
+msgstr ""
+
+#: includes/class-repostock-admin.php:221
+#: includes/class-repostock-admin.php:239
+msgid "Save changes"
+msgstr ""
+
+#: includes/class-repostock-admin.php:231
+msgid "Now"
+msgstr ""
+
+#: includes/class-repostock-admin.php:232
+msgid "New"
+msgstr ""
+
+#: includes/class-repostock-admin.php:251
+msgid "Out of stock products"
+msgstr ""
+
+#: includes/class-repostock-admin.php:275
+msgid "Everything is in stock."
+msgstr ""
+
+#. translators: %d: number of products.
+#: includes/class-repostock-admin.php:281
+#, php-format
+msgid "%d product to restock"
+msgid_plural "%d products to restock"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-repostock-admin.php:288
+msgid "View and restock"
+msgstr ""
+
+#: includes/class-repostock-ajax.php:41 includes/class-repostock-ajax.php:119
+msgid "You are not allowed to change the stock."
+msgstr ""
+
+#: includes/class-repostock-ajax.php:56 includes/class-repostock-ajax.php:179
+msgid "Invalid data."
+msgstr ""
+
+#: includes/class-repostock-ajax.php:86
+msgid "It could not be saved."
+msgstr ""
+
+#: includes/class-repostock-ajax.php:137 includes/class-repostock-table.php:324
+msgid "Simple product"
+msgstr ""
+
+#: includes/class-repostock-ajax.php:138 includes/class-repostock-table.php:378
+msgid "Variable product"
+msgstr ""
+
+#: includes/class-repostock-ajax.php:139
+msgid "Variation"
+msgstr ""
+
+#: includes/class-repostock-ajax.php:221
+msgid "The ID and the SKU are from different products."
+msgstr ""
+
+#: includes/class-repostock-ajax.php:231
+msgid "This product has variations: use one line for each."
+msgstr ""
+
+#: includes/class-repostock-ajax.php:238 includes/class-repostock-table.php:447
+msgid "Uses the quantity of the product"
+msgstr ""
+
+#. translators: %s: list of stock statuses.
+#: includes/class-repostock-ajax.php:276
+#, php-format
+msgid "The status is not valid. Use one of these: %s."
+msgstr ""
+
+#: includes/class-repostock-ajax.php:293
+msgid "The product does not exist."
+msgstr ""
+
+#: includes/class-repostock-ajax.php:296
+msgid "You are not allowed to edit this product."
+msgstr ""
+
+#: includes/class-repostock-ajax.php:329
+msgid ""
+"The stock changed while you were editing. This is the current value: check "
+"it and save again."
+msgstr ""
+
+#: includes/class-repostock-ajax.php:344
+msgid "A shared quantity can only be removed from the product page."
+msgstr ""
+
+#: includes/class-repostock-ajax.php:348
+msgid "The status is not valid."
+msgstr ""
+
+#: includes/class-repostock-table.php:84
+msgid "Result"
+msgstr ""
+
+#: includes/class-repostock-table.php:127
+msgid "Mark as in stock"
+msgstr ""
+
+#: includes/class-repostock-table.php:128
+msgid "Mark as out of stock"
+msgstr ""
+
+#: includes/class-repostock-table.php:139
+msgid "All"
+msgstr ""
+
+#: includes/class-repostock-table.php:140
+msgid "Out of stock"
+msgstr ""
+
+#: includes/class-repostock-table.php:141
+msgid "Low stock"
+msgstr ""
+
+#: includes/class-repostock-table.php:142
+msgid "On backorder"
+msgstr ""
+
+#: includes/class-repostock-table.php:143
+msgid "In stock"
+msgstr ""
+
+#: includes/class-repostock-table.php:251
+msgid "All categories"
+msgstr ""
+
+#: includes/class-repostock-table.php:258
+msgid "Filter"
+msgstr ""
+
+#: includes/class-repostock-table.php:266
+msgid "No products match this filter."
+msgstr ""
+
+#: includes/class-repostock-table.php:322
+msgid "Quantity shared by its variations"
+msgstr ""
+
+#: includes/class-repostock-table.php:327
+msgid "Disabled variation"
+msgstr ""
+
+#: includes/class-repostock-table.php:327
+msgid "Private"
+msgstr ""
+
+#. translators: %d: number of variations.
+#: includes/class-repostock-table.php:380
+#, php-format
+msgid "%d variation"
+msgid_plural "%d variations"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of variations out of stock.
+#: includes/class-repostock-table.php:384
+#, php-format
+msgid "%d out of stock"
+msgstr ""
+
+#. translators: %s: product name.
+#: includes/class-repostock-table.php:425
+#, php-format
+msgid "Status of %s"
+msgstr ""
+
+#. translators: %s: product name.
+#: includes/class-repostock-table.php:442
+#, php-format
+msgid "Units of %s"
+msgstr ""
+
+#: includes/class-repostock-table.php:444
+msgid "Stock management"
+msgstr ""
